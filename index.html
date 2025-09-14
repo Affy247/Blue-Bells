@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blue Bells - Handcrafted Jewelry</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header and Navigation Bar -->
+    <header class="navbar">
+        <div class="nav-left">
+            <div class="search-box">
+                <i class="fas fa-search"></i>
+                <input type="text" id="searchInput" placeholder="Search...">
+            </div>
+        </div>
+        <div class="nav-center">
+            <h1>Blue Bells</h1>
+            <p class="tagline">Elegance redefined to beautify you</p>
+        </div>
+        <div>
+            <nav>
+                <a href="#home" class="nav-link active" data-category="gifts, weddings">Home</a>
+                <a href="#casuals" class="nav-link" data-category="casuals">Casuals</a>
+                <a href="#gifts" class="nav-link" data-category="gifts">To Gift..</a>
+                <a href="#gems" class="nav-link" data-category="gems">Gems & Stones</a>
+                <a href="#weddings" class="nav-link" data-category="weddings">Weddings</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Featured Collection Section -->
+    <section class="featured-section">
+        <h2 class="section-title">Featured Collection</h2>
+        <div class="featured-grid">
+            <!-- Hard-coded top picks -->
+            <div class="product-card featured-card">
+                <img src="https://placehold.co/600x400/d4b4a6/fff?text=Golden+Serenity" alt="Golden Serenity Necklace">
+                <div class="card-content">
+                    <h3>Golden Serenity Necklace</h3>
+                    <p class="price">$125.00</p>
+                    <button class="dm-button" data-item="Golden Serenity Necklace">DM on WhatsApp</button>
+                </div>
+            </div>
+            <div class="product-card featured-card">
+                <img src="https://placehold.co/600x400/d4a6c2/fff?text=Sparkle+Earrings" alt="Celestial Sparkle Earrings">
+                <div class="card-content">
+                    <h3>Celestial Sparkle Earrings</h3>
+                    <p class="price">$150.00</p>
+                    <button class="dm-button" data-item="Celestial Sparkle Earrings">DM on WhatsApp</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content Area - Products will be rendered here -->
+    <main id="product-grid">
+        <!-- Product cards will be dynamically added here by JavaScript -->
+    </main>
+
+    <!-- Email Subscription Section -->
+    <section class="email-subscribe-section">
+        <div class="subscribe-container">
+            <h2>Stay Updated</h2>
+            <p>Enter your email to receive updates on new collections and special offers.</p>
+            <form id="subscribeForm">
+                <input type="email" id="emailInput" placeholder="Enter your email address" required>
+                <button type="submit" class="subscribe-button">Subscribe</button>
+            </form>
+            <p id="subscribe-message" class="hidden"></p>
+        </div>
+    </section>
+    
+    <!-- The WhatsApp Modal -->
+    <div id="whatsappModal" class="modal">
+        <div class="modal-content">
+            <button id="closeModal" class="close-button">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+                </svg>
+            </button>
+            <h3>Ready to Order?</h3>
+            <p>
+                Click the button below to message us directly on WhatsApp and place your order for <span id="modal-item-name"></span>.
+            </p>
+            <a id="whatsappLink" href="#" target="_blank" class="whatsapp-button">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.62.43 3.2.14 4.79l-1.89 6.89 7.02-1.84c1.55.22 3.12.33 4.8.33h.01c5.44 0 9.89-4.45 9.89-9.91s-4.45-9.91-9.91-9.91zm3.89 13.91l-.22.13c-.93.53-2.15 1.05-2.73 1.05-.73 0-1.4-.41-2.06-1.07-.66-.66-1.12-1.33-1.12-2.06 0-.58.52-1.8.84-2.73l.13-.22c.16-.27.42-.42.72-.42h1.2c.28 0 .5.19.57.45l.18.66c.07.25-.01.53-.19.72l-.37.36c-.22.21-.29.49-.19.75.1.26.4.52.88.94.48.42.78.72.94.88.26.1.54.03.75-.19l.36-.37c.19-.18.47-.26.72-.19l.66.18c.26.07.45.29.45.57v1.2c0 .3-.15.56-.42.72z" fill="white"/>
+                </svg>
+                Chat on WhatsApp
+            </a>
+        </div>
+    </div>
+
+    <!-- Footer Section -->
+    <footer>
+        <p>&copy; 2024 Blue Bells. All rights reserved.</p>
+    </footer>
+
+    <script src="scrit.js"></script>
+</body>
+</html>

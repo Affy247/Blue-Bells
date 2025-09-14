@@ -1,0 +1,386 @@
+/* Google Fonts Import */
+@import url('https://www.google.com/search?q=https://fonts.googleapis.com/css2%3Ffamily%3DPlayfair%2BDisplay:wght%40400%3B700%26family%3DInter:wght%40400%3B500%3B600%26display%3Dswap');
+
+/* Base Styles */
+body {
+font-family: 'Inter', sans-serif;
+background-color: #fcf8f2;
+color: #444;
+line-height: 1.6;
+margin: 0;
+padding: 0;
+}
+
+h1, h2, h3 {
+font-family: 'Playfair Display', serif;
+color: #3b3b3b;
+margin: 0 0 1rem;
+}
+
+/* Navbar */
+.navbar {
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 1rem 2rem;
+background-color: #fff;
+box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+position: sticky;
+top: 0;
+z-index: 100;
+}
+
+.nav-left, .nav-right {
+flex: 1;
+display: flex;
+align-items: center;
+}
+
+.nav-left {
+justify-content: flex-start;
+}
+
+.nav-center {
+flex-grow: 1;
+text-align: center;
+}
+
+.nav-center h1 {
+font-size: 2rem;
+margin: 0;
+}
+
+.nav-center .tagline {
+font-family: 'Playfair Display', serif;
+font-size: 0.9rem;
+font-style: italic;
+color: #8c6045;
+margin-top: 0.25rem;
+}
+
+.nav-right {
+justify-content: flex-end;
+}
+
+.nav-link {
+font-size: 1rem;
+text-decoration: none;
+color: #666;
+margin-left: 1.5rem;
+transition: color 0.3s, border-bottom 0.3s;
+}
+
+.nav-link:hover, .nav-link.active {
+color: #a8795a;
+border-bottom: 2px solid #a8795a;
+}
+
+.search-box {
+display: flex;
+align-items: center;
+border: 1px solid #ccc;
+border-radius: 20px;
+padding: 0.5rem 1rem;
+background-color: #f0f0f0;
+}
+
+.search-box i {
+color: #888;
+}
+
+.search-box input {
+border: none;
+background: transparent;
+outline: none;
+margin-left: 0.5rem;
+font-size: 1rem;
+width: 200px;
+}
+
+/* Featured Collection Section */
+.featured-section {
+padding: 4rem 2rem;
+max-width: 1400px;
+margin: 0 auto;
+text-align: center;
+}
+
+.section-title {
+font-size: 2.5rem;
+text-align: center;
+margin-bottom: 2rem;
+}
+
+.featured-grid {
+display: grid;
+grid-template-columns: repeat(2, minmax(280px, 1fr));
+gap: 2rem;
+justify-content: center;
+}
+
+/* Product Grid */
+#product-grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+gap: 2rem;
+padding: 4rem 2rem;
+max-width: 1400px;
+margin: 0 auto;
+}
+
+.product-card {
+background-color: #fff;
+border-radius: 12px;
+box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+overflow: hidden;
+transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+transform: translateY(-5px);
+box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.product-card img {
+width: 100%;
+height: 300px;
+object-fit: cover;
+}
+
+.card-content {
+padding: 1.5rem;
+}
+
+.card-content h3 {
+font-size: 1.5rem;
+margin-bottom: 0.5rem;
+}
+
+.card-content .category {
+font-size: 0.9rem;
+color: #a8795a;
+font-weight: 500;
+margin-bottom: 0.5rem;
+text-transform: uppercase;
+}
+
+.card-content .price {
+font-size: 1.25rem;
+font-weight: 600;
+color: #3b3b3b;
+margin-top: 1rem;
+}
+
+.dm-button {
+width: 100%;
+margin-top: 1rem;
+padding: 0.75rem;
+background-color: #25d366;
+color: #fff;
+border: none;
+border-radius: 8px;
+font-weight: bold;
+cursor: pointer;
+transition: background-color 0.3s ease;
+}
+
+.dm-button:hover {
+background-color: #128c7e;
+}
+
+/* Email Subscription Section */
+.email-subscribe-section {
+background-color: #f0e6d6;
+text-align: center;
+padding: 4rem 2rem;
+margin: 4rem 0;
+}
+
+.subscribe-container {
+max-width: 600px;
+margin: 0 auto;
+}
+
+.subscribe-container h2 {
+font-size: 2.5rem;
+}
+
+.subscribe-container p {
+font-size: 1.1rem;
+color: #666;
+}
+
+#subscribeForm {
+display: flex;
+justify-content: center;
+margin-top: 2rem;
+}
+
+#emailInput {
+padding: 0.75rem 1rem;
+border: 1px solid #a8795a;
+border-radius: 8px 0 0 8px;
+outline: none;
+width: 70%;
+}
+
+.subscribe-button {
+padding: 0.75rem 1.5rem;
+border: none;
+background-color: #a8795a;
+color: #fff;
+font-weight: bold;
+border-radius: 0 8px 8px 0;
+cursor: pointer;
+transition: background-color 0.3s ease;
+}
+
+.subscribe-button:hover {
+background-color: #8c6045;
+}
+
+#subscribe-message {
+margin-top: 1rem;
+font-weight: bold;
+transition: opacity 0.3s;
+}
+
+#subscribe-message.hidden {
+opacity: 0;
+}
+
+#subscribe-message.success {
+color: #25d366;
+}
+
+#subscribe-message.error {
+color: #d32525;
+}
+
+/* Modal Styling */
+.modal {
+display: none;
+position: fixed;
+z-index: 1000;
+left: 0;
+top: 0;
+width: 100%;
+height: 100%;
+overflow: auto;
+background-color: rgba(0,0,0,0.6);
+backdrop-filter: blur(5px);
+-webkit-backdrop-filter: blur(5px);
+justify-content: center;
+align-items: center;
+}
+
+.modal.is-visible {
+display: flex;
+animation: fadeIn 0.3s ease-in-out;
+}
+
+@keyframes fadeIn {
+from { opacity: 0; }
+to { opacity: 1; }
+}
+
+.modal-content {
+background-color: #fff;
+padding: 2rem;
+border-radius: 1rem;
+box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+max-width: 24rem;
+width: 100%;
+position: relative;
+animation: slideIn 0.4s ease-out;
+text-align: center;
+}
+
+@keyframes slideIn {
+from { transform: translateY(-50px); opacity: 0; }
+to { transform: translateY(0); opacity: 1; }
+}
+
+.modal-content h3 {
+font-size: 1.5rem;
+font-weight: 600;
+color: #4b5563;
+margin-bottom: 1rem;
+}
+
+.modal-content p {
+color: #6b7280;
+}
+
+.close-button {
+position: absolute;
+top: 1rem;
+right: 1rem;
+background: none;
+border: none;
+cursor: pointer;
+color: #9ca3af;
+transition: color 0.2s;
+}
+
+.close-button:hover {
+color: #4b5563;
+}
+
+.whatsapp-button {
+display: inline-flex;
+align-items: center;
+justify-content: center;
+width: 100%;
+margin-top: 1.5rem;
+background-color: #25d366;
+color: #fff;
+font-weight: 600;
+padding: 0.75rem 1rem;
+border-radius: 0.75rem;
+box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+text-decoration: none;
+transition: background-color 0.3s, box-shadow 0.3s;
+}
+
+.whatsapp-button:hover {
+background-color: #128c7e;
+box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.whatsapp-button svg {
+margin-right: 0.5rem;
+}
+
+/* Footer Styling */
+footer {
+text-align: center;
+color: #9ca3af;
+padding: 2rem;
+font-size: 0.875rem;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+.navbar {
+flex-direction: column;
+}
+.nav-left, .nav-right {
+margin-top: 1rem;
+justify-content: center;
+}
+.nav-right nav {
+display: flex;
+flex-wrap: wrap;
+justify-content: center;
+}
+.nav-link {
+margin: 0.5rem;
+}
+#product-grid, .featured-grid {
+padding: 2rem 1rem;
+}
+.featured-grid {
+grid-template-columns: 1fr;
+}
+}
